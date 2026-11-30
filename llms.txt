@@ -1,0 +1,24 @@
+# PARTNER MATCH
+
+> PARTNER MATCH helps tennis players in New York City find a hitting partner. Members post when and where they want to play in a shared Slack workspace, another member taps "I'm in," and they play. Every level. No app to download, just Slack.
+
+## Key facts
+
+- What: a members' community for finding tennis partners, rallies and matches in New York City.
+- Where: New York City, on public courts in all five boroughs.
+- Levels: every level, NTRP 2.5 to 5.0+.
+- How it works: in Slack, type /match and pick when, where and what (a rally, a friendly or a competitive match). Or use /hit to invite one player directly. Another member taps "I'm in," you confirm details by message, then you play.
+- Member commands: /match, /hit, /openmatch, /score, /stats, /ladder.
+- Joining: membership is by application. Apply here: https://tally.so/r/xX9M2d
+- Ladder: a challenge ladder for members. The Fall 2026 season has ended; Adam Mamawala finished #1 (5–4) as the first ladder champion. The 2027 season will be announced in #ladder.
+
+## Pages
+
+- [Home](https://partnermatch.io/): what PARTNER MATCH is, how Post / Match / Play works, and how to apply
+- [Ladder](https://partnermatch.io/ladder): Fall '26 final standings and the ladder rules
+- [Guidelines](https://partnermatch.io/guidelines): community rules — follow through, be honest about your level, communicate directly, be on time, respect NYC Parks courts, keep it about tennis, three-strike no-show policy
+
+## Contact
+
+- Instagram: https://instagram.com/partnermatch.io
+- Email: team@partnermatch.io

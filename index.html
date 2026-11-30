@@ -3,319 +3,164 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PARTNER MATCH — Find a tennis partner in NYC.</title>
-<meta name="description" content="NYC tennis. Find a hitting partner. All boroughs. All levels.">
-<meta property="og:title" content="PARTNER MATCH">
-<meta property="og:description" content="Find a tennis partner in NYC.">
-<meta property="og:image" content="https://partnermatch.io/og-image.png">
+<title>PARTNER MATCH — Find a tennis partner in NYC</title>
+<meta name="description" content="Find a tennis partner in NYC. Post when and where you want to play, another member taps I'm in, and you play. Every level. No app, just Slack.">
+<link rel="canonical" href="https://partnermatch.io/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://partnermatch.io">
-<!-- Google tag (gtag.js) -->
+<meta property="og:title" content="PARTNER MATCH — Find a tennis partner in NYC">
+<meta property="og:description" content="Stop scrolling. Start hitting. Every level. No app, just Slack.">
+<meta property="og:url" content="https://partnermatch.io/">
+<meta property="og:image" content="https://partnermatch.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SportsOrganization",
+      "@id": "https://partnermatch.io/#org",
+      "name": "PARTNER MATCH",
+      "alternateName": "Partner Match",
+      "url": "https://partnermatch.io/",
+      "logo": "https://partnermatch.io/logo-black.svg",
+      "image": "https://partnermatch.io/og-image.png",
+      "description": "A members' community that helps tennis players in New York City find a hitting partner through Slack. Every level, NTRP 2.5 to 5.0+.",
+      "sport": "Tennis",
+      "areaServed": {
+        "@type": "City",
+        "name": "New York City"
+      },
+      "email": "team@partnermatch.io",
+      "sameAs": [
+        "https://instagram.com/partnermatch.io"
+      ],
+      "potentialAction": {
+        "@type": "JoinAction",
+        "name": "Apply to join",
+        "target": "https://tally.so/r/xX9M2d"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://partnermatch.io/#site",
+      "url": "https://partnermatch.io/",
+      "name": "PARTNER MATCH",
+      "publisher": {
+        "@id": "https://partnermatch.io/#org"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to find a tennis partner with PARTNER MATCH",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Post",
+          "text": "Type /match in any Slack channel. Pick when, where and what: a rally, a friendly or a competitive match. Or use /hit to invite one player directly."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Match",
+          "text": "Your request posts to the borough channel. Another player taps \"I'm in.\" /openmatch shows every open request."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Play",
+          "text": "You both get a message to sort the details. Show up and hit. Afterwards, /score logs who won."
+        }
+      ]
+    }
+  ]
+}
+</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-H1QGRBCEG9"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-H1QGRBCEG9');
 </script>
-<link rel="icon" type="image/png" href="favicon.png">
-<style>
-  @font-face {
-    font-family: 'Square721';
-    src: url('square721-bold-ext.otf') format('opentype');
-    font-weight: 700;
-    font-style: normal;
-    font-display: swap;
-  }
-
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-
-  body {
-    background: #fff;
-    color: #000;
-    font-family: 'Square721', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    font-weight: 700;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  .page {
-    width: 100%;
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 0 6vw;
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-  }
-
-  .header {
-    display: flex;
-    align-items: center;
-    gap: clamp(16px, 4vw, 28px);
-    padding: clamp(24px, 5vh, 40px) 0;
-    border-bottom: 1px solid #f0f0f0;
-  }
-
-  .logo-link {
-    display: block;
-    width: clamp(80px, 20vw, 140px);
-    flex-shrink: 0;
-  }
-  .logo-stack {
-    width: 100%;
-    height: auto;
-    display: block;
-  }
-
-  .header-text h1 {
-    font-size: clamp(20px, 5.5vw, 32px);
-    line-height: 1.1;
-    color: #000;
-    margin-bottom: 4px;
-  }
-
-  .header-text .subtitle {
-    font-size: clamp(11px, 2.8vw, 14px);
-    color: #999;
-  }
-
-/* ── Nav ── */
-.nav {
-    display: flex;
-    gap: clamp(10px, 2.5vw, 20px);
-    padding: clamp(12px, 2vh, 16px) 0;
-    border-bottom: 1px solid #f0f0f0;
-    flex-wrap: wrap;
-  }
-  
-.nav a {
-  font-size: clamp(10px, 2.4vw, 12px);
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  text-decoration: none;
-  color: #bbb;
-  transition: color .15s ease;
-}
-.nav a:hover { color: #888; }
-.nav a.active { color: #000; }
-
-/* ── Ladder banner ── */
-.banner {
-  display: block;
-  margin-top: clamp(12px, 2vh, 16px);
-  padding: clamp(10px, 2vh, 14px) clamp(14px, 3vw, 18px);
-  border: 2px solid #ff00ff;
-  border-radius: 2px;
-  text-decoration: none;
-  text-align: center;
-  font-size: clamp(10px, 2.6vw, 13px);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: #000;
-  transition: background .15s ease, color .15s ease;
-}
-.banner:hover { background: #ff00ff; color: #000; }
-.banner .arrow { color: #ff00ff; margin-left: .4em; }
-.banner:hover .arrow { color: #000; }
-
-/* ── Content ── */
-.content {
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  flex: 1;
-  justify-content: center;
-  padding: clamp(24px, 4vh, 36px) 0;
-}
-  
-.headline {
-  font-size: clamp(28px, 9vw, 56px);
-  line-height: 1.05;
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
-  color: #000;
-  margin-bottom: clamp(20px, 4vh, 36px);
-  opacity: 0;
-  animation: up .5s ease .1s forwards;
-}
-.headline .green { color: #00ff00; }
-
-.sub {
-  font-size: clamp(13px, 3.5vw, 20px);
-  line-height: 1.5;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  color: #000;
-  margin-bottom: clamp(6px, 1.5vh, 12px);
-  opacity: 0;
-  animation: up .5s ease .2s forwards;
-}
-
-.small {
-  font-size: clamp(10px, 2.5vw, 14px);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #aaa;
-  margin-bottom: clamp(28px, 5vh, 48px);
-  opacity: 0;
-  animation: up .5s ease .3s forwards;
-}
-
-.cta {
-  display: inline-block;
-  padding: clamp(12px, 2.5vh, 16px) clamp(28px, 8vw, 48px);
-  background: #00ff00;
-  color: #000;
-  font-family: inherit;
-  font-weight: 700;
-  font-size: clamp(12px, 3vw, 15px);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  text-decoration: none;
-  border: none;
-  border-radius: 2px;
-  cursor: pointer;
-  transition: transform .12s ease, box-shadow .12s ease;
-  opacity: 0;
-  animation: up .5s ease .45s forwards;
-}
-.cta:hover { transform: translateY(-2px); box-shadow: 0 4px 20px rgba(0,255,0,.3); }
-.cta:active { transform: translateY(0); box-shadow: none; }
-
-.founding {
-  margin-top: clamp(14px, 2.5vh, 20px);
-  font-size: clamp(11px, 2.8vw, 14px);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #00ff00;
-  opacity: 0;
-  animation: up .5s ease .45s forwards;
-}
-
-.ticker {
-  margin-top: clamp(6px, 1vh, 10px);
-  font-size: clamp(9px, 2.2vw, 11px);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #999;
-  opacity: 0;
-  animation: up .5s ease .5s forwards;
-}
-  
-.quotes {
-  margin-top: clamp(36px, 6vh, 56px);
-  display: flex;
-  flex-direction: column;
-  gap: clamp(12px, 2vh, 18px);
-  opacity: 0;
-  animation: up .5s ease .6s forwards;
-}
-
-.quote {
-  font-size: clamp(10px, 2.6vw, 13px);
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  color: #999;
-  line-height: 1.5;
-}
-
-.quote .name {
-  color: #00ff00;
-}
-
-/* ── Footer ── */
-.foot {
-  padding: clamp(16px, 3vh, 24px) 6vw;
-  text-align: center;
-  font-size: clamp(9px, 2vw, 11px);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.foot .cyan { color: #00ffff; }
-.foot .yellow { color: #ffff00; }
-.foot .magenta { color: #ff00ff; }
-.foot a { text-decoration: none; }
-.foot .ig { color: #aaa; margin-left: 1em; transition: color .15s ease; }
-.foot .ig:hover { color: #666; }
-
-@keyframes up {
-from { opacity: 0; transform: translateY(12px); }
-to { opacity: 1; transform: translateY(0); }
-}
-@media (prefers-reduced-motion: reduce) {
-.sub, .small, .cta, .founding, .ticker, .quotes { animation: none; opacity: 1; }
-}
-</style>
 <script async src="https://tally.so/widgets/embed.js"></script>
+<script>
+  function pmApply(e, label) {
+    try { gtag('event', 'cta_click', { event_category: 'engagement', event_label: label }); } catch (_) {}
+    if (window.Tally && Tally.openPopup) {
+      e.preventDefault();
+      Tally.openPopup('xX9M2d', { width: 700, hideTitle: true, overlay: true, emoji: { text: '👋', animation: 'wave' } });
+    }
+  }
+</script>
 </head>
 <body>
-
-<div class="page">
-
-  <div class="header">
-    <a href="/" class="logo-link">
-      <img src="logo-stack.png" alt="PARTNER MATCH" class="logo-stack">
-    </a>
-    <div class="header-text">
-      <h1>PARTNER MATCH</h1>
-      <p class="subtitle">Find your tennis partner!</p>
-    </div>
-  </div>
-
-  <div class="nav">
-    <a href="/" class="active">Home</a>
-    <a href="/whats-new">What's New</a>
-    <a href="/how-it-works">How It Works</a>
-    <a href="/ladder">Ladder</a>
-    <a href="/guidelines">Guidelines</a>
-    <a href="/about">About</a>
-  </div>
-
-  <a href="/ladder" class="banner" onclick="gtag('event', 'banner_click', { event_category: 'engagement', event_label: 'ladder' })">
-  🪜 PARTNER MATCH LADDER — Fall '26 is live. Live standings<span class="arrow">→</span></a>
-
-  <div class="content">
-    <h2 class="headline">Stop scrolling.<br><span class="green">Start hitting.</span></h2>
-    <p class="sub">NYC tennis. All boroughs.<br>All levels.</p>
-    <p class="small">No app. Just Slack.</p>
-    <button data-tally-open="xX9M2d" data-tally-width="700" data-tally-hide-title="1" data-tally-overlay="1" data-tally-emoji-text="👋" data-tally-emoji-animation="wave" class="cta" onclick="gtag('event', 'cta_click', { event_category: 'engagement', event_label: 'founding_member' })">Become a founding member</button>    
-    <p class="founding">First 500. Free. Forever.</p>
-    <p class="ticker" id="ticker"></p>
-    <div class="quotes">
-      <p class="quote">"This is exactly what NYC tennis players need" — <span class="name">Aishan</span></p>
-      <p class="quote">"Thank you for creating the app!" — <span class="name">Agustín</span></p>
-      <p class="quote">"Already got a match, it's super user friendly!" — <span class="name">Tyler</span></p>
-    </div>
-  </div>
-
+<div class="wrap">
+<header class="site-header">
+<a class="logo" href="/"><img src="/logo-black.svg" alt="PARTNER MATCH, home" width="240" height="48"></a>
+<nav class="site-nav caps" aria-label="Main">
+<a href="/ladder">Ladder</a>
+<a href="/guidelines">Guidelines</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="hero-copy">
+<a class="ladder-pill" href="/ladder"><span>Ladder — Fall '26 final standings.<br class="br-phone"> See results</span><span aria-hidden="true">→</span></a>
+<div class="heads">
+<h1 class="display">Find a tennis<br>partner in NYC</h1>
+<p class="display highlight">Stop scrolling. Start hitting.</p>
 </div>
-
-<div class="foot">
-  <span class="cyan">Partner Match</span>
-  <span class="yellow"> — </span>
-  <span class="magenta">NYC 2026</span>
-  <a href="https://instagram.com/partnermatch.io" class="ig">Instagram</a>
+<p class="every caps">Every level. No app, just Slack.</p>
+<a class="btn btn-black" href="https://tally.so/r/xX9M2d" onclick="pmApply(event, 'hero_apply')">Apply to join</a>
 </div>
-
-<script>
-(function() {
-  var API = "https://worker-production-81ea.up.railway.app/api/count";
-  fetch(API)
-    .then(function(r) { return r.json(); })
-    .then(function(d) {
-      if (d.remaining > 0) {
-        document.getElementById("ticker").textContent =
-          d.remaining + " of 500 spots remaining";
-      } else {
-        document.getElementById("ticker").textContent =
-          "Founding member spots are full";
-      }
-    })
-    .catch(function() {});
-})();
-</script>
-
+<div class="court" aria-hidden="true"><div class="inner">
+<div class="end" style="border-bottom:3px solid #000"></div>
+<div class="row" style="border-bottom:6px solid #000"><div class="cell display bg-cyan" style="border-right:3px solid #000">Post</div><div class="cell"></div></div>
+<div class="row" style="border-bottom:3px solid #000"><div class="cell" style="border-right:3px solid #000"></div><div class="cell display bg-magenta">Match</div></div>
+<div class="end display bg-yellow" style="display:flex;align-items:center;padding:0 14px;font-size:22px">Play</div>
+</div></div>
+</section>
+<section class="pmp" aria-label="How it works">
+<details class="bg-cyan" open>
+<summary class="display"><h2 class="sh">Post</h2></summary>
+<div class="body">
+<p>Type <strong>/match</strong> in any Slack channel. Pick when, where and what: a rally, a friendly or a competitive match.</p>
+<p>Or use <strong>/hit</strong> to invite one player directly. Suggest up to two times, or agree on one later.</p>
+</div>
+</details>
+<details class="bg-magenta" open>
+<summary class="display"><h2 class="sh">Match</h2></summary>
+<div class="body">
+<p>Your request posts to the borough channel. Another player taps <strong>"I'm in."</strong></p>
+<p>Looking for someone else's request? <strong>/openmatch</strong> shows every open one.</p>
+</div>
+</details>
+<details class="bg-yellow" open>
+<summary class="display"><h2 class="sh">Play</h2></summary>
+<div class="body">
+<p>You both get a message to sort the details. Show up and hit.</p>
+<p>Afterwards, <strong>/score</strong> logs who won, <strong>/stats</strong> shows your record and streak, and <strong>/ladder</strong> lets you challenge up and climb.</p>
+</div>
+</details>
+</section>
+<section class="quotes" aria-label="What members say">
+<p>"This is exactly what NYC tennis players need." <span class="who">Aishan</span></p>
+<p>"Thank you for creating the app!" <span class="who">Agustín</span></p>
+<p>"Already got a match, it's super user friendly!" <span class="who">Tyler</span></p>
+</section>
+</main>
+<section class="join-band" id="join">
+<h2 class="display">Find a tennis partner in NYC</h2>
+<a class="btn btn-green" href="https://tally.so/r/xX9M2d" onclick="pmApply(event, 'footer_apply')">Apply to join</a>
+</section>
+<footer class="site-footer caps">
+<p><span class="c-cyan">PARTNER MATCH</span> <span class="c-yellow">—</span> <span class="c-magenta">NYC 2026</span></p>
+<div class="links">
+<a href="mailto:team@partnermatch.io">team@partnermatch.io</a>
+<a href="https://instagram.com/partnermatch.io">Instagram</a>
+</div>
+</footer>
+</div>
 </body>
 </html>
